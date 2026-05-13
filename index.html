@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <div id="paginaFormulario">
+
+      <h1>Enviar Feedback</h1>
+
+      <form action="/feedbacks/enviar" method="POST">
+        <input type="text" name="nome" placeholder="Seu nome" required />
+        <textarea name="comentario" placeholder="Seu comentário" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <a href="/?pagina=lista">Ver feedbacks enviados</a>
+
+    </div>
+
+    <div id="paginaLista" style="display:none">
+
+      <h1>Feedbacks</h1>
+      <ul id="listaFeedbacks"></ul>
+      <p id="msgVazia" style="display:none">Nenhum feedback ainda.</p>
+      <a href="/">Enviar novo feedback</a>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
